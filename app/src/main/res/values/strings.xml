@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">QuizNova</string>
+    <string name="category_coding">Coding</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_back">Back</string>
+    <string name="java">Java</string>
+    <string name="c_lang">C</string>
+    <string name="php">PHP</string>
+    <string name="python">Python</string>
+    <string name="desc_back">Back Button</string>
+    <string name="desc_banner">Category Banner</string>
+    <string name="desc_java_icon">Java Icon</string>
+    <string name="desc_c_icon">C Icon</string>
+    <string name="desc_php_icon">PHP Icon</string>
+    <string name="desc_python_icon">Python Icon</string>
+
+    <!-- Replace with your actual Web Client ID from Firebase Console -->
+    <string name="default_web_client_id">60541913636-f7u2h1v1u2h1v1u2h1v1u2h1v1.apps.googleusercontent.com</string>
+</resources>

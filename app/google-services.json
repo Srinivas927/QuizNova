@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "60541913636",
+    "project_id": "quiznova-3b2fa",
+    "storage_bucket": "quiznova-3b2fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:60541913636:android:59835c5c4867869f14a6b1",
+        "android_client_info": {
+          "package_name": "com.yourname.quiznova"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTXoIXNq-xicUbfmiYgxyBPt5lNDhsX-c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

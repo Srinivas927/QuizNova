@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer Glow -->
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:gradientRadius="40dp"
+                android:startColor="#33FFB800"
+                android:endColor="#00000000"
+                android:type="radial" />
+        </shape>
+    </item>
+
+    <!-- Main Circle -->
+    <item android:top="5dp" android:bottom="5dp" android:left="5dp" android:right="5dp">
+        <shape android:shape="oval">
+            <stroke
+                android:width="2dp"
+                android:color="#FFB800" />
+            <solid android:color="#1A050510" />
+        </shape>
+    </item>
+</layer-list>

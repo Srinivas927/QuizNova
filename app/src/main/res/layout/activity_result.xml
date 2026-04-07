@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#07091A"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="24dp"
+        android:paddingBottom="32dp">
+
+        <!--  ══════════════════════════════
+                     SCORE CARD
+                ══════════════════════════════  -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            app:cardBackgroundColor="#0D1133"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:paddingTop="28dp"
+                android:paddingBottom="24dp"
+                android:gravity="center">
+
+                <!--  Trophy  -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🏆"
+                    android:textSize="52sp"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginBottom="10dp"/>
+
+                <!--  YOUR SCORE label  -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="YOUR SCORE"
+                    android:textColor="#6B7280"
+                    android:textSize="12sp"
+                    android:letterSpacing="0.2"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginBottom="6dp"/>
+
+                <!--  Score e.g. "1 / 12"  -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginBottom="24dp">
+                    <TextView
+                        android:id="@+id/tvScoreCorrect"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="1"
+                        android:textColor="#FFFFFF"
+                        android:textSize="52sp"
+                        android:textStyle="bold"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text=" / "
+                        android:textColor="#2E3460"
+                        android:textSize="36sp"
+                        android:textStyle="bold"/>
+                    <TextView
+                        android:id="@+id/tvScoreTotal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="12"
+                        android:textColor="#2E3460"
+                        android:textSize="36sp"
+                        android:textStyle="bold"/>
+                </LinearLayout>
+
+                <!--  Divider  -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#161A3A"
+                    android:layout_marginBottom="20dp"/>
+
+                <!--  Stats Row  -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="3">
+
+                    <!--  CORRECT  -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="center">
+                        <TextView
+                            android:layout_width="44dp"
+                            android:layout_height="44dp"
+                            android:text="✓"
+                            android:textColor="#14D278"
+                            android:textSize="20sp"
+                            android:gravity="center"
+                            android:background="@drawable/bg_stat_correct"
+                            android:layout_gravity="center_horizontal"
+                            android:layout_marginBottom="8dp"/>
+                        <TextView
+                            android:id="@+id/tvCorrect"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="1"
+                            android:textColor="#14D278"
+                            android:textSize="20sp"
+                            android:textStyle="bold"
+                            android:layout_gravity="center_horizontal"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="CORRECT"
+                            android:textColor="#3A3E6A"
+                            android:textSize="10sp"
+                            android:letterSpacing="0.1"
+                            android:layout_gravity="center_horizontal"
+                            android:layout_marginTop="2dp"/>
+                    </LinearLayout>
+
+                    <!--  WRONG  -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="center">
+                        <TextView
+                            android:layout_width="44dp"
+                            android:layout_height="44dp"
+                            android:text="✗"
+                            android:textColor="#FF5050"
+                            android:textSize="20sp"
+                            android:gravity="center"
+                            android:background="@drawable/bg_stat_wrong"
+                            android:layout_gravity="center_horizontal"
+                            android:layout_marginBottom="8dp"/>
+                        <TextView
+                            android:id="@+id/tvWrong"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="11"
+                            android:textColor="#FF5050"
+                            android:textSize="20sp"
+                            android:textStyle="bold"
+                            android:layout_gravity="center_horizontal"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="WRONG"
+                            android:textColor="#3A3E6A"
+                            android:textSize="10sp"
+                            android:letterSpacing="0.1"
+                            android:layout_gravity="center_horizontal"
+                            android:layout_marginTop="2dp"/>
+                    </LinearLayout>
+
+                    <!--  TIME  -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="center">
+                        <TextView
+                            android:layout_width="44dp"
+                            android:layout_height="44dp"
+                            android:text="⏱"
+                            android:textSize="18sp"
+                            android:gravity="center"
+                            android:background="@drawable/bg_stat_time"
+                            android:layout_gravity="center_horizontal"
+                            android:layout_marginBottom="8dp"/>
+                        <TextView
+                            android:id="@+id/tvTime"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="1m 3s"
+                            android:textColor="#A082FF"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:layout_gravity="center_horizontal"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="TIME"
+                            android:textColor="#3A3E6A"
+                            android:textSize="10sp"
+                            android:letterSpacing="0.1"
+                            android:layout_gravity="center_horizontal"
+                            android:layout_marginTop="2dp"/>
+                        <!--  Best Time badge  -->
+                        <TextView
+                            android:id="@+id/tvBestTime"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text=""
+                            android:textColor="#F4C430"
+                            android:textSize="9sp"
+                            android:layout_gravity="center_horizontal"
+                            android:layout_marginTop="2dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!--  ══════════════════════════════
+                     AI ANALYSIS CARD
+                ══════════════════════════════  -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            app:cardBackgroundColor="#0D1133"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <!--  Left accent bar  -->
+                <View
+                    android:layout_width="4dp"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/bg_accent_bar"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <!--  Header  -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginBottom="10dp">
+                        <View
+                            android:layout_width="10dp"
+                            android:layout_height="10dp"
+                            android:background="@drawable/bg_gold_dot"
+                            android:layout_marginEnd="8dp"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="AI ANALYSIS &amp; FEEDBACK"
+                            android:textColor="#F4C430"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:letterSpacing="0.1"/>
+                    </LinearLayout>
+
+                    <!--  Feedback text  -->
+                    <TextView
+                        android:id="@+id/tvAiFeedback"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Good effort! Keep practicing to master the topic. Focus on reviewing the areas where you made mistakes."
+                        android:textColor="#8B92C4"
+                        android:textSize="14sp"
+                        android:lineSpacingMultiplier="1.5"/>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!--  ══════════════════════════════
+                     FEEDBACK CARD
+                ══════════════════════════════  -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardBackgroundColor="#0D1133"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="HOW WAS YOUR EXPERIENCE?"
+                    android:textColor="#4A5080"
+                    android:textSize="11sp"
+                    android:letterSpacing="0.15"
+                    android:layout_marginBottom="16dp"/>
+
+                <!--  Stars  -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="16dp">
+                    <ImageView
+                        android:id="@+id/star1"
+                        android:layout_width="38dp"
+                        android:layout_height="38dp"
+                        android:src="@drawable/ic_star_outline"
+                        android:padding="4dp"
+                        android:layout_marginEnd="6dp"
+                        android:contentDescription="Star 1"/>
+                    <ImageView
+                        android:id="@+id/star2"
+                        android:layout_width="38dp"
+                        android:layout_height="38dp"
+                        android:src="@drawable/ic_star_outline"
+                        android:padding="4dp"
+                        android:layout_marginEnd="6dp"
+                        android:contentDescription="Star 2"/>
+                    <ImageView
+                        android:id="@+id/star3"
+                        android:layout_width="38dp"
+                        android:layout_height="38dp"
+                        android:src="@drawable/ic_star_outline"
+                        android:padding="4dp"
+                        android:layout_marginEnd="6dp"
+                        android:contentDescription="Star 3"/>
+                    <ImageView
+                        android:id="@+id/star4"
+                        android:layout_width="38dp"
+                        android:layout_height="38dp"
+                        android:src="@drawable/ic_star_outline"
+                        android:padding="4dp"
+                        android:layout_marginEnd="6dp"
+                        android:contentDescription="Star 4"/>
+                    <ImageView
+                        android:id="@+id/star5"
+                        android:layout_width="38dp"
+                        android:layout_height="38dp"
+                        android:src="@drawable/ic_star_outline"
+                        android:padding="4dp"
+                        android:contentDescription="Star 5"/>
+                </LinearLayout>
+
+                <!--  Input  -->
+                <EditText
+                    android:id="@+id/etSuggestion"
+                    android:layout_width="match_parent"
+                    android:layout_height="90dp"
+                    android:hint="Any suggestions for us?"
+                    android:textColorHint="#2A2E50"
+                    android:textColor="#C8CBFF"
+                    android:textSize="13sp"
+                    android:background="@drawable/bg_input_dark"
+                    android:padding="12dp"
+                    android:gravity="top|start"
+                    android:inputType="textMultiLine"
+                    android:layout_marginBottom="14dp"/>
+
+                <!--  Submit  -->
+                <Button
+                    android:id="@+id/btnSubmitFeedback"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="SUBMIT FEEDBACK"
+                    android:textColor="#FFFFFF"
+                    android:textSize="13sp"
+                    android:letterSpacing="0.15"
+                    android:textStyle="bold"
+                    android:background="@drawable/bg_btn_primary"
+                    android:stateListAnimator="@null"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!--  ══════════════════════════════
+                     PLAY AGAIN BUTTON
+                ══════════════════════════════  -->
+        <Button
+            android:id="@+id/btnPlayAgain"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="⟳ PLAY AGAIN"
+            android:textColor="#14D278"
+            android:textSize="14sp"
+            android:letterSpacing="0.2"
+            android:textStyle="bold"
+            android:background="@drawable/bg_btn_outline_green"
+            android:stateListAnimator="@null"/>
+
+        <!-- Back to Home Button -->
+        <Button
+            android:id="@+id/btnHome"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="BACK TO HOME"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:backgroundTint="#3949AB"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="16dp"/>
+
+    </LinearLayout>
+</ScrollView>

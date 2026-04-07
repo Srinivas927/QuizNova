@@ -1,0 +1,52 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#0A2A2F"
+        android:pathData="M54,54m-54,0a54,54 0,1 1,108 0a54,54 0,1 1,-108 0"/>
+
+    <!-- Hexagon -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2"
+        android:fillColor="@android:color/transparent"
+        android:pathData="
+            M54,20
+            L78,34
+            L78,64
+            L54,78
+            L30,64
+            L30,34
+            Z"/>
+
+    <!-- Connecting Nodes -->
+    <path android:fillColor="#00E5FF" android:pathData="M54,20m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0"/>
+    <path android:fillColor="#00E5FF" android:pathData="M78,34m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0"/>
+    <path android:fillColor="#00E5FF" android:pathData="M78,64m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0"/>
+    <path android:fillColor="#00E5FF" android:pathData="M54,78m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0"/>
+    <path android:fillColor="#00E5FF" android:pathData="M30,64m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0"/>
+    <path android:fillColor="#00E5FF" android:pathData="M30,34m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0"/>
+
+    <!-- Center Circle -->
+    <path
+        android:pathData="M54,49m-16,0a16,16 0,1 1,32 0a16,16 0,1 1,-32 0"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2"
+        android:fillColor="@android:color/transparent"/>
+
+    <!-- Letter Q -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="
+            M54,38
+            A11,11 0 1,1 53.9,38
+            M60,60
+            L65,65"
+        android:strokeWidth="2"
+        android:strokeColor="#00E5FF"/>
+
+</vector>
